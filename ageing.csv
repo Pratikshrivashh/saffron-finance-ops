@@ -1,0 +1,18 @@
+customer_code,customer_name,invoice_no,invoice_date,due_date,credit_days,days_overdue,ageing_bucket,invoice_total,approved_credit_note,verified_paid,open_balance_strict,pending_review_receipt,net_open_after_review,review_status,stop_supply_flag,source
+C03,Metro FreshMart Retail Pvt Ltd,INV-1002,2026-08-28,2026-10-27,60,34,31-60 Days Overdue,315000.00,0.00,0.00,315000.00,0.00,315000.00,OPEN,NO,Tally Sales Register
+C09,Vidarbha Trading Co,INV-1011,2026-09-25,2026-10-25,30,36,31-60 Days Overdue,23100.00,0.00,0.00,23100.00,0.00,23100.00,OPEN,NO,Tally Sales Register
+C04,Godavari Agencies,INV-1018,2026-10-12,2026-11-11,30,19,1-30 Days Overdue,84000.00,0.00,0.00,84000.00,82320.00,1680.00,PENDING_REVIEW_RECEIPT,NO,Tally Sales Register
+C14,Om Sai Supermarkets,INV-1023,2026-10-20,2026-11-19,30,11,1-30 Days Overdue,26250.00,0.00,11500.00,14750.00,14750.00,0.00,PENDING_REVIEW_RECEIPT,NO,Tally Sales Register
+C05,Nandi Foods Distribution,INV-1027,2026-10-22,2026-12-06,45,0,Not Due,63000.00,0.00,0.00,63000.00,0.00,63000.00,OPEN,NO,Tally Sales Register
+C01,Shree Balaji Traders,INV-1029,2026-10-26,2026-11-25,30,5,1-30 Days Overdue,52500.00,0.00,0.00,52500.00,0.00,52500.00,OPEN,NO,Tally Sales Register
+C06,Patil & Sons,INV-1030,2026-10-28,2026-11-27,30,3,1-30 Days Overdue,31500.00,3150.00,0.00,28350.00,0.00,28350.00,OPEN,NO,Tally Sales Register
+C03,Metro FreshMart Retail Pvt Ltd,INV-1031,2026-11-02,2027-01-01,60,0,Not Due,472500.00,0.00,0.00,472500.00,0.00,472500.00,OPEN,NO,Tally Sales Register
+C10,Ganesh Wholesale,NGP-0089,2026-11-03,2026-12-03,30,0,Not Due,57020.00,0.00,0.00,57020.00,55020.00,2000.00,PENDING_REVIEW_RECEIPT,NO,Nagpur PDF (NGP-0089.pdf)
+C08,Sai Krupa Enterprises,INV-1034,2026-11-06,2026-12-06,30,0,Not Due,36750.00,0.00,0.00,36750.00,36750.00,0.00,PENDING_REVIEW_RECEIPT,NO,Tally Sales Register
+C10,Ganesh Wholesale,INV-1035,2026-11-09,2026-12-09,30,0,Not Due,53760.00,0.00,0.00,53760.00,0.00,53760.00,OPEN,NO,Tally Sales Register
+UNVERIFIED,Wardha Kirana Stores,NGP-0090,2026-11-10,2026-11-10,0,20,1-30 Days Overdue,21000.00,0.00,0.00,21000.00,0.00,21000.00,OPEN,YES (KYC/GSTIN INVALID),Nagpur PDF (NGP-0090.pdf)
+C09,Vidarbha Trading Co,INV-1040,2026-11-18,2026-12-18,30,0,Not Due,18900.00,0.00,0.00,18900.00,0.00,18900.00,OPEN,NO,Tally Sales Register
+C11,Kaveri Mart LLP,INV-1041,2026-11-20,2027-01-04,45,0,Not Due,67200.00,0.00,0.00,67200.00,0.00,67200.00,OPEN,NO,Tally Sales Register
+C05,Nandi Foods Distribution,INV-1043,2026-11-23,2027-01-07,45,0,Not Due,84000.00,0.00,0.00,84000.00,0.00,84000.00,OPEN,NO,Tally Sales Register
+C14,Om Sai Supermarkets,INV-1045,2026-11-25,2026-12-25,30,0,Not Due,15750.00,0.00,0.00,15750.00,0.00,15750.00,OPEN,NO,Tally Sales Register
+C01,Shree Balaji Traders,INV-1046,2026-11-26,2026-12-26,30,0,Not Due,34650.00,0.00,0.00,34650.00,0.00,34650.00,OPEN,NO,Tally Sales Register
